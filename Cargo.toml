@@ -4,6 +4,6 @@ members = [
     "capitulo-02-adivinha-jogo",
     "capitulo-03-01-variaveis",
     "capitulo-03-02-tipos-de-dados",
-    "capitulo-03-03-funcoes",
+    "capitulo-03-03-funcoes", "capitulo-03-04-comentarios",
     "exercicios/boletim-01",
 ]
