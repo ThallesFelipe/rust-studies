@@ -1,0 +1,9 @@
+[workspace]
+resolver = "3"
+members = [
+    "capitulo-02-adivinha-jogo",
+    "capitulo-03-01-variaveis",
+    "capitulo-03-02-tipos-de-dados",
+    "capitulo-03-03-funcoes",
+    "exercicios/boletim-01",
+]
