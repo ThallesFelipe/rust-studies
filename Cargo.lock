@@ -10,6 +10,10 @@ dependencies = [
 ]
 
 [[package]]
+name = "batalha-02"
+version = "0.1.0"
+
+[[package]]
 name = "boletim-exercicio-01"
 version = "0.1.0"
 
