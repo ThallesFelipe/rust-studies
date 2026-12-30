@@ -81,6 +81,7 @@ fn main() {
 
             if vida_monstro <= 0 {
                 heroi_venceu = true;
+                turno += 1;
                 break;
             }
 
@@ -111,7 +112,7 @@ fn main() {
 
     if heroi_venceu {
         println!("O héroi venceu! PARABÉNS!");
-    } else if !heroi_venceu && vida_heroi > 0 {
+    } else if vida_heroi > 0 {
         println!("O héroi fugiu da batalha... :(");
     } else {
         println!("Você perdeu. :( ")

@@ -18,7 +18,7 @@ fn main() {
     }
 
     let condicao = true;
-    let numero = if condicao { 5 } else { 6 }; // Isso é tipo um retorno?
+    let numero = if condicao { 5 } else { 6 }; // Isso é tipo um retorno? Não, não é, é uma atribuição.
 
     // Espera printar 5
     println!("O valor do número é: {numero}");

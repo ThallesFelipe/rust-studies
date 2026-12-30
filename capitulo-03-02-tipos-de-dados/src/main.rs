@@ -12,8 +12,8 @@ fn main() {
     let num = 2.0;
     println!("{}", std::any::type_name_of_val(&num));
 
-    let another_num: f32 = 3.0;
-    println!("{}", std::any::type_name_of_val(&another_num));
+    let outro_num: f32 = 3.0;
+    println!("{}", std::any::type_name_of_val(&outro_num));
 
     // Operações matemáticas: as mesmas que quase toda linguagem de programação
 

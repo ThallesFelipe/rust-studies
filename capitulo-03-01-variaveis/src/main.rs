@@ -7,10 +7,10 @@ fn main() {
 
     {
         let x = x * 2;
-        println!("O valor de x no escopo local é: {x}");
+        println!("O valor de x é: {x}");
     }
 
-    println!("O valor de x no escopo globa: {x}");
+    println!("O valor de x é: {x}");
 
     let espaços = "    ";
     let espaços = espaços.len();
